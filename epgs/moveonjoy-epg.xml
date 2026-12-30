@@ -5,219 +5,6 @@
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/hbo_plus-mediano.png" />
     <url>http://www.gatotv.com</url>
   </channel>
-  <programme start="20261228011400 -0600" stop="20261228030000 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">Alquiler de padrinos</title>
-  </programme>
-  <programme start="20261228030000 -0600" stop="20261228043400 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">Anatema</title>
-  </programme>
-  <programme start="20261228043400 -0600" stop="20261228055900 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">Una periodista romántica</title>
-  </programme>
-  <programme start="20261228055900 -0600" stop="20261228075400 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">Exterminio: El Templo de Huesos</title>
-    <desc lang="es">Ampliando el mundo creado por Danny Boyle y Alex Garland en 28 años después, pero dándole un giro radical, Nia DaCosta dirige Exterminio: El Templo de Huesos. En esta continuación de la épica historia, el Dr. Kelson (Ralph Fiennes) se ve envuelto en una impactante nueva relación – con consecuencias que podrían cambiar el mundo tal como lo conocen – y el encuentro de Spike (Alfie Williams) con Jimmy Cristal (Jack O'Connell) se convierte en una pesadilla de la que no puede escapar. En el mundo del Templo de los Huesos, los infectados ya no representan la mayor amenaza para la supervivencia – la inhumanidad de los supervivientes puede ser aún más extraña y aterradora.</desc>
-    <credits>
-      <director>Nia DaCosta</director>
-      <actor>Ralph Fiennes</actor>
-      <actor>Jack O'Connell</actor>
-      <actor>Alfie Williams</actor>
-      <actor>Erin Kellyman</actor>
-      <actor>Chi Lewis-Parry</actor>
-      <actor>Emma Laird</actor>
-      <actor>Maura Bird</actor>
-      <actor>Ghazi Al Ruffai</actor>
-      <producer>Andrew Macdonald</producer>
-      <producer>Peter Rice</producer>
-      <composer>Hildur Guðnadóttir</composer>
-    </credits>
-    <date>2026</date>
-    <category lang="es">Terror</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/exterminio_el_templo_de_huesos.jpg" />
-    <country lang="es">Reino Unido</country>
-    <rating system="MX">
-      <value>R</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261228075400 -0600" stop="20261228103400 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">Demon Slayer - Kimetsu No Yaiba Castillo infinito</title>
-  </programme>
-  <programme start="20261228103400 -0600" stop="20261228124900 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">La Hora de la Desaparición</title>
-    <desc lang="es">Cuando todos los niños de la misma clase, menos uno, desaparecen misteriosamente la misma noche, exactamente a la misma hora, una comunidad se pregunta quién o qué está detrás de su desaparición.</desc>
-    <credits>
-      <director>Zach Cregger</director>
-      <actor>Josh Broli</actor>
-      <actor>Julia Garner</actor>
-      <actor>Alden Ehrenreich</actor>
-      <actor>Austin Abrams</actor>
-      <actor>Cary Christopher</actor>
-      <actor>Benedict Wong</actor>
-      <actor>Amy Madigan</actor>
-      <actor>June Diane Raphael</actor>
-      <producer>Roy Lee</producer>
-      <producer>Zach Cregger</producer>
-      <composer>Ryan Holladay</composer>
-      <composer>Hays Holladay</composer>
-    </credits>
-    <date>2025</date>
-    <category lang="es">Terror</category>
-    <category lang="es">Misterio</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/la_hora_de_la_desaparicion.jpg" />
-    <rating system="MX">
-      <value>R</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261228124900 -0600" stop="20261228145300 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">El Hombre Araña</title>
-    <desc lang="es">Siendo un nerd y torpe por naturaleza, la vida de Peter Parker (Tobey Maguire) ha dado un giro inesperado cuando es mordido accidentalmente por una araña radiactiva. De la noche a la mañana Peter se transforma y es capaz de crear telarañas que son disparadas desde sus muñecas, la habilidad de adherirse a las paredes, fuerza increíble y un primordial sentido arácnido. Utilizando un traje hecho en casa, Peter está dispuesto a cambiar la vida que le rodea, sea como sea. Cuando un criminal asesina a su tío Ben, él descubre que “con un gran poder viene una gran responsabilidad”. Peter se convierte en un peleador contra el crimen conocido como El Hombre Araña.</desc>
-    <credits>
-      <director>Sam Raimi</director>
-      <actor>Tobey Maguire</actor>
-      <actor>Willem Dafoe</actor>
-      <actor>Kirsten Dunst</actor>
-      <actor>James Franco</actor>
-      <actor>Cliff Robertson</actor>
-      <actor>Rosemary Harris</actor>
-      <producer>Laura Ziskin</producer>
-      <producer>Ian Bryce</producer>
-      <composer>Danny Elfman</composer>
-    </credits>
-    <date>2002</date>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventura</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/el_hombre_arana.jpg" />
-    <rating system="MX">
-      <value>PG-13</value>
-    </rating>
-    <star-rating system="MX">
-      <value>7.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261228145300 -0600" stop="20261228165300 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">Teléfono Negro 2</title>
-    <desc lang="es">El Raptor busca vengarse de Finn (Mason Thames) desde el más allá amenazando a su hermana menor, Gwen (Madeleine McGraw).Mientras Finn, ahora de 17 años, lucha por la vida tras su cautiverio, Gwen, de 15 años, comienza a recibir llamadas en sueños desde el teléfono negro y a tener visiones inquietantes de tres chicos acosados en un campamento de invierno conocido como Lago Alpino.Decidida a resolver el misterio y poner fin al tormento que sufren ella y su hermano, Gwen convence a Finn de visitar el campamento durante una tormenta invernal. Allí, descubre una desgarradora intersección entre El Raptor y la historia de su propia familia. Juntos, ella y Finn deberán enfrentarse a un asesino que se ha vuelto más poderoso en la muerte y más significativo para ellos de lo que ninguno de los dos podría imaginar.</desc>
-    <credits>
-      <director>Scott Derrickson</director>
-      <actor>Mason Thames</actor>
-      <actor>Madeleine McGraw</actor>
-      <actor>Ethan Hawke</actor>
-      <actor>Demián Bichir</actor>
-      <actor>Jeremy Davies</actor>
-      <actor>Miguel Mora</actor>
-      <actor>Arianna Rivas</actor>
-      <actor>Anna Lore</actor>
-      <producer>Jason Blum</producer>
-      <producer>Scott Derrickson</producer>
-      <composer>Atticus Derrickson</composer>
-    </credits>
-    <date>2025</date>
-    <category lang="es">Terror</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/telefono_negro_2.jpg" />
-    <rating system="MX">
-      <value>R</value>
-    </rating>
-    <star-rating system="MX">
-      <value>7.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261228165300 -0600" stop="20261228185700 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">Liga de la Justicia</title>
-    <desc lang="es">Superman, Batman, la mujer maravilla entre otros súper héroes que unen sus fuerzas para combatir las mayores amenazas.</desc>
-    <credits>
-      <director>Zack Snyder</director>
-      <actor>Henry Cavill</actor>
-      <actor>Ben Affleck</actor>
-      <actor>Gal Gadot</actor>
-      <actor>Ezra Miller</actor>
-      <actor>Ray Fisher</actor>
-      <actor>Jason Momoa</actor>
-    </credits>
-    <date>2017</date>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventura</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/la_liga_de_la_justicia.jpg" />
-    <rating system="MX">
-      <value>PG-13</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261228185700 -0600" stop="20261228205700 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">Exterminio: La Evolución</title>
-    <desc lang="es">Exterminio: La Evolución, una nueva y aterradora historia de terror de autor ambientada en el mundo creado por Exterminio. Han pasado casi tres décadas desde que el virus de la rabia escapó de un laboratorio de armas biológicas, y ahora, aún en una cuarentena impuesta despiadadamente, algunos han encontrado la manera de sobrevivir entre los infectados. Uno de estos supervivientes vive en una pequeña isla conectada al continente por una única carretera fuertemente defendida. Cuando uno de ellos abandona la isla en una misión hacia el corazón oscuro del continente, descubre secretos, maravillas y horrores que han mutado no solo a los infectados, sino también a otros supervivientes.</desc>
-    <credits>
-      <director>Danny Boyle</director>
-      <actor>Jodie Comer</actor>
-      <actor>Aaron Taylor-Johnson</actor>
-      <actor>Ralph Fiennes</actor>
-      <actor>Jack O'Connell</actor>
-      <actor>Alfie Williams</actor>
-      <actor>Erin Kellyman</actor>
-      <actor>Edvin Ryding</actor>
-      <actor>Chi Lewis-Parry</actor>
-      <producer>Danny Boyle</producer>
-      <producer>Alex Garland</producer>
-      <composer>Hildur Guðnadóttir</composer>
-    </credits>
-    <date>2025</date>
-    <category lang="es">Terror</category>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/exterminio_la_evolucion.jpg" />
-    <country lang="es">Reino Unido</country>
-    <rating system="MX">
-      <value>R</value>
-    </rating>
-    <star-rating system="MX">
-      <value>7.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261228205700 -0600" stop="20261228225300 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">Exterminio: El Templo de Huesos</title>
-    <desc lang="es">Ampliando el mundo creado por Danny Boyle y Alex Garland en 28 años después, pero dándole un giro radical, Nia DaCosta dirige Exterminio: El Templo de Huesos. En esta continuación de la épica historia, el Dr. Kelson (Ralph Fiennes) se ve envuelto en una impactante nueva relación – con consecuencias que podrían cambiar el mundo tal como lo conocen – y el encuentro de Spike (Alfie Williams) con Jimmy Cristal (Jack O'Connell) se convierte en una pesadilla de la que no puede escapar. En el mundo del Templo de los Huesos, los infectados ya no representan la mayor amenaza para la supervivencia – la inhumanidad de los supervivientes puede ser aún más extraña y aterradora.</desc>
-    <credits>
-      <director>Nia DaCosta</director>
-      <actor>Ralph Fiennes</actor>
-      <actor>Jack O'Connell</actor>
-      <actor>Alfie Williams</actor>
-      <actor>Erin Kellyman</actor>
-      <actor>Chi Lewis-Parry</actor>
-      <actor>Emma Laird</actor>
-      <actor>Maura Bird</actor>
-      <actor>Ghazi Al Ruffai</actor>
-      <producer>Andrew Macdonald</producer>
-      <producer>Peter Rice</producer>
-      <composer>Hildur Guðnadóttir</composer>
-    </credits>
-    <date>2026</date>
-    <category lang="es">Terror</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/exterminio_el_templo_de_huesos.jpg" />
-    <country lang="es">Reino Unido</country>
-    <rating system="MX">
-      <value>R</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261228225300 -0600" stop="20261229013300 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">Demon Slayer - Kimetsu No Yaiba Castillo infinito</title>
-  </programme>
   <programme start="20261229013300 -0600" stop="20261229030000 -0600" channel="Canal.HBO.Plus.mx">
     <title lang="es">Devorador de almas</title>
   </programme>
@@ -359,41 +146,31 @@
     <title lang="es">El Aprendiz de Vampiro</title>
   </programme>
   <programme start="20261230030000 -0600" stop="20261230040500 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">Host ten cuidado a quien llamas</title>
+    <title lang="es">Ten cuidado a quién llamas</title>
   </programme>
-  <programme start="20261230040500 -0600" stop="20261230054500 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">Hombres de Negro</title>
-    <desc lang="es">Sigue las hazañas de los agentes Kay (Tommy Lee Jones) y Jay (Will Smith), miembros de una organización ultra secreta establecida para monitorear la actividad alienígena en la Tierra. Los dos MiB se encuentran en medio de la trama mortal de un terrorista intergaláctico, Edgar (Vincent D'Onofrio) que llegó a la Tierra para asesinar a dos embajadores de galaxias opuestas.</desc>
+  <programme start="20261230040500 -0600" stop="20261230054600 -0600" channel="Canal.HBO.Plus.mx">
+    <title lang="es">MIB Hombres de negro</title>
+  </programme>
+  <programme start="20261230054600 -0600" stop="20261230081100 -0600" channel="Canal.HBO.Plus.mx">
+    <title lang="es">El Sorprendente Hombre Araña 2: La Amenaza de Electro</title>
+    <desc lang="es">Siempre hemos sabido que la batalla más importante del Hombre Araña ha sido la batalla contra sí mismo: la pelea entre las obligaciones como Peter Parker (Andrew Garfield) y las extraordinarias responsabilidades del Hombre Araña. Pero en El Sorprendente Hombre Araña 2: La Amenaza de Electro, Peter Parker deberá enfrentar un gran conflicto que se aproxima. Esta vez ser el Hombre Araña tiene su precio, solamente el Hombre Araña puede proteger a los ciudadanos de Nueva York de los sorprendentes villanos que amenazan la ciudad. Con la llegada de Electro (Jamie Foxx), Peter se verá las caras con un villano más poderoso que él. Y su viejo amigo, Harry Osborn (Dane DeHaan), regresa, Peter se da cuenta que todos sus enemigos tienen algo en común: OsCorp.</desc>
     <credits>
-      <director>Barry Sonnenfeld</director>
-      <actor>Tommy Lee Jones</actor>
-      <actor>Will Smith</actor>
-      <actor>Linda Fiorentino</actor>
-      <actor>Vincent D'Onofrio</actor>
-      <actor>Rip Torn</actor>
-      <actor>Tony Shalhoub</actor>
-      <producer>Walter F. Parkes</producer>
-      <producer>Laurie MacDonald</producer>
-      <composer>Danny Elfman</composer>
+      <director>Marc Webb</director>
+      <actor>Andrew Garfield</actor>
+      <actor>Emma Stone</actor>
+      <actor>Jamie Foxx</actor>
+      <actor>Dane DeHaan</actor>
+      <actor>Paul Giamatti</actor>
+      <actor>Sally Field</actor>
     </credits>
-    <date>1997</date>
+    <date>2014</date>
+    <category lang="es">Acción</category>
     <category lang="es">Aventura</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Misterio</category>
-    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Familia</category>
     <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/hombres_de_negro.jpg" />
-    <rating system="MX">
-      <value>PG-13</value>
-    </rating>
-    <star-rating system="MX">
-      <value>7.0</value>
-    </star-rating>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/el_sorprendente_hombre_arana_2_la_amenaza_de_electro.jpg" />
   </programme>
-  <programme start="20261230054500 -0600" stop="20261230081000 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">El sorprendente Hombre Araña 2 La venganza de Electro</title>
-  </programme>
-  <programme start="20261230081000 -0600" stop="20261230104500 -0600" channel="Canal.HBO.Plus.mx">
+  <programme start="20261230081100 -0600" stop="20261230104500 -0600" channel="Canal.HBO.Plus.mx">
     <title lang="es">Mujer Maravilla 1984</title>
     <desc lang="es">Sinopsis no disponible.</desc>
     <credits>
@@ -422,12 +199,12 @@
     </star-rating>
   </programme>
   <programme start="20261230104500 -0600" stop="20261230122500 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">Talk to Me</title>
+    <title lang="es">Háblame</title>
   </programme>
-  <programme start="20261230122500 -0600" stop="20261230144500 -0600" channel="Canal.HBO.Plus.mx">
+  <programme start="20261230122500 -0600" stop="20261230144600 -0600" channel="Canal.HBO.Plus.mx">
     <title lang="es">El conjuro 2</title>
   </programme>
-  <programme start="20261230144500 -0600" stop="20261230171000 -0600" channel="Canal.HBO.Plus.mx">
+  <programme start="20261230144600 -0600" stop="20261230171000 -0600" channel="Canal.HBO.Plus.mx">
     <title lang="es">El hombre araña 3</title>
   </programme>
   <programme start="20261230171000 -0600" stop="20261230190000 -0600" channel="Canal.HBO.Plus.mx">
@@ -457,6 +234,193 @@
     <star-rating system="MX">
       <value>6.0</value>
     </star-rating>
+  </programme>
+  <programme start="20261230190000 -0600" stop="20261230212600 -0600" channel="Canal.HBO.Plus.mx">
+    <title lang="es">Mujer Maravilla</title>
+    <desc lang="es">Antes de que fuera la Mujer Maravilla, era Diana (Gal Gadot), princesa de las Amazonas, entrenada para ser una guerrera invencible. Cuando un piloto americano se estrella en sus costas, ella salta al agua para rescatar al piloto llamado Steve Trevor (Chris Pine). Cuando las Amazonas se dan cuenta que están siendo invadidas, el aviador y ellas entran en combate contra ellos. Steve es interrogado por la reina Hippolyta (Connie Nielsen), y él le responde que está allí para evitar la guerra de guerras. Diana toma la decisión de salir al mundo para evitar que este sea destruido. Diana descubrirá sus plenos poderes … y su verdadero destino.</desc>
+    <credits>
+      <director>Patty Jenkins</director>
+      <actor>Gal Gadot</actor>
+      <actor>Chris Pine</actor>
+      <actor>Connie Nielsen</actor>
+      <actor>Robin Wright</actor>
+      <producer>Charles Roven</producer>
+      <producer>Zack Snyder</producer>
+      <composer>Rupert Gregson-Williams</composer>
+    </credits>
+    <date>2017</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventura</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/mujer_maravilla.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261230212600 -0600" stop="20261231000300 -0600" channel="Canal.HBO.Plus.mx">
+    <title lang="es">Mujer Maravilla 1984</title>
+    <desc lang="es">Sinopsis no disponible.</desc>
+    <credits>
+      <director>Patty Jenkins</director>
+      <actor>Gal Gadot</actor>
+      <actor>Chris Pine</actor>
+      <actor>Kristen Wiig</actor>
+      <actor>Pedro Pascal</actor>
+      <actor>Robin Wright</actor>
+      <actor>Connie Nielsen</actor>
+      <producer>Charles Roven</producer>
+      <producer>Deborah Snyder</producer>
+      <composer>Hans Zimmer</composer>
+    </credits>
+    <date>2020</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventura</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/mujer_maravilla_1984.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>5.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231000300 -0600" stop="20261231012500 -0600" channel="Canal.HBO.Plus.mx">
+    <title lang="es">Juega o muere</title>
+  </programme>
+  <programme start="20261231012500 -0600" stop="20261231030000 -0600" channel="Canal.HBO.Plus.mx">
+    <title lang="es">Desde adentro</title>
+  </programme>
+  <programme start="20261231030000 -0600" stop="20261231050000 -0600" channel="Canal.HBO.Plus.mx">
+    <title lang="es">El Avispón Verde</title>
+  </programme>
+  <programme start="20261231050000 -0600" stop="20261231070000 -0600" channel="Canal.HBO.Plus.mx">
+    <title lang="es">The Conjuring: The Devil Made Me Do It</title>
+    <desc lang="es">El Conjuro 3: Revela una escalofriante historia de terror, asesinato y maldad desconocida que conmocionó incluso a los investigadores paranormales experimentados de la vida real, Ed (Patrick Wilson) y Lorraine Warren (Vera Farmiga). Uno de los casos más sensacionales de sus archivos, comienza con una lucha por el alma de un niño, luego los lleva más allá de cualquier cosa que hayan visto antes, para marcar la primera vez en la historia de los Estados Unidos que un sospechoso de asesinato que afirmaría estar poseído por un demonio como defensa.</desc>
+    <credits>
+      <director>Michael Chaves</director>
+      <actor>Vera Farmiga</actor>
+      <actor>Megan Ashley Brown</actor>
+      <actor>Patrick Wilson</actor>
+      <actor>Mitchell Hoog</actor>
+      <actor>Ruairi O'Connor</actor>
+      <actor>Sarah Catherine Hook</actor>
+      <actor>Julian Hilliard</actor>
+      <producer>James Wan</producer>
+      <producer>Peter Safran</producer>
+      <composer>Joseph Bishara</composer>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Terror</category>
+    <category lang="es">Misterio</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/el_conjuro_3_el_diablo_me_obligo_a_hacerlo.jpg" />
+    <rating system="MX">
+      <value>R</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231070000 -0600" stop="20261231093500 -0600" channel="Canal.HBO.Plus.mx">
+    <title lang="es">Matrix Resurrecciones</title>
+    <desc lang="es">Sin sinopsis.</desc>
+    <credits>
+      <director>Lana Wachowski</director>
+      <actor>Keanu Reeves</actor>
+      <actor>Carrie-Anne Moss</actor>
+      <actor>Yahya Abdul-Mateen II</actor>
+      <actor>Jessica Henwick</actor>
+      <actor>Jonathan Groff</actor>
+      <actor>Neil Patrick Harris</actor>
+      <actor>Priyanka Chopra Jonas</actor>
+      <actor>Jada Pinkett Smith</actor>
+      <producer>Grant Hill</producer>
+      <producer>James McTeigue</producer>
+      <composer>Johnny Klimek</composer>
+      <composer>Tom Tykwer</composer>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/matrix_resurrecciones.jpg" />
+    <rating system="MX">
+      <value>R</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231093500 -0600" stop="20261231112000 -0600" channel="Canal.HBO.Plus.mx">
+    <title lang="es">The Black Demon</title>
+  </programme>
+  <programme start="20261231112000 -0600" stop="20261231132500 -0600" channel="Canal.HBO.Plus.mx">
+    <title lang="es">Liga de la Justicia</title>
+    <desc lang="es">Superman, Batman, la mujer maravilla entre otros súper héroes que unen sus fuerzas para combatir las mayores amenazas.</desc>
+    <credits>
+      <director>Zack Snyder</director>
+      <actor>Henry Cavill</actor>
+      <actor>Ben Affleck</actor>
+      <actor>Gal Gadot</actor>
+      <actor>Ezra Miller</actor>
+      <actor>Ray Fisher</actor>
+      <actor>Jason Momoa</actor>
+    </credits>
+    <date>2017</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventura</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/la_liga_de_la_justicia.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231132500 -0600" stop="20261231150500 -0600" channel="Canal.HBO.Plus.mx">
+    <title lang="es">Undertone Frecuencia maldita</title>
+  </programme>
+  <programme start="20261231150500 -0600" stop="20261231172500 -0600" channel="Canal.HBO.Plus.mx">
+    <title lang="es">Spider-Man: De Regreso a Casa</title>
+    <desc lang="es">Un joven Peter Parker (Tom Holland) comienza a navegar con su nueva identidad como el super héroe Spider-Man. Emocionado por su experiencia con Los Vengadores, Peter regresa a casa, donde vive con su tía May (Marisa Tomei), bajo la atenta mirada de su nuevo mentor Tony Stark (Robert Downey Jr.). Peter intenta volver de nuevo a su rutina diaria – distraído por los pensamientos de probar ser más que el vecino amistoso, el Hombre Araña – pero cuando el Buitre (Michael Keaton) emerge como un nuevo villano, todo lo que a Peter le importa será amenazado.</desc>
+    <credits>
+      <director>Jon Watts</director>
+      <actor>Tom Holland</actor>
+      <actor>Michael Keaton</actor>
+      <actor>Donald Glover</actor>
+      <actor>Zendaya</actor>
+      <actor>Jacob Batalon</actor>
+      <actor>Tony Revolori</actor>
+      <actor>Laura Harrier</actor>
+      <actor>Tyne Daly</actor>
+      <producer>Kevin Feige</producer>
+      <producer>Amy Pascal</producer>
+      <composer>Michael Giacchino</composer>
+    </credits>
+    <date>2017</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventura</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/spider-man_de_regreso_a_casa.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231172500 -0600" stop="20261231190000 -0600" channel="Canal.HBO.Plus.mx">
+    <title lang="es">Immaculate</title>
   </programme>
   <channel id="Sky.Comedy.HD.uk">
     <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1143.png" />
@@ -22921,102 +22885,6 @@
         <display-name lang="en">NFL</display-name>
         <icon src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a2/National_Football_League_logo.svg/1200px-National_Football_League_logo.svg.png" />
     </channel>
-    <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228010000 +0000" stop="20261228020000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228040000 +0000" stop="20261228050000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228090000 +0000" stop="20261228100000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228160000 +0000" stop="20261228170000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228190000 +0000" stop="20261228200000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228210000 +0000" stop="20261228220000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
-    <programme start="20261228230000 +0000" stop="20261228235900 +0000" channel="MLB.Baseball.Dummy.us">
-        <title lang="en">MLB Baseball</title>
-        <desc lang="en">MLB Baseball</desc>
-    </programme>
     <programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="MLB.Baseball.Dummy.us">
         <title lang="en">MLB Baseball</title>
         <desc lang="en">MLB Baseball</desc>
@@ -23305,101 +23173,101 @@
         <title lang="en">MLB Baseball</title>
         <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228010000 +0000" stop="20261228020000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228040000 +0000" stop="20261228050000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228090000 +0000" stop="20261228100000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101150000 +0000" stop="20270101160000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228160000 +0000" stop="20261228170000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228190000 +0000" stop="20261228200000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228210000 +0000" stop="20261228220000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
-    <programme start="20261228230000 +0000" stop="20261228235900 +0000" channel="NBA.Basketball.Dummy.us">
-        <title lang="en">NBA Basketball</title>
-        <desc lang="en">NBA Basketball</desc>
+    <programme start="20270101230000 +0000" stop="20270101235900 +0000" channel="MLB.Baseball.Dummy.us">
+        <title lang="en">MLB Baseball</title>
+        <desc lang="en">MLB Baseball</desc>
     </programme>
     <programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="NBA.Basketball.Dummy.us">
         <title lang="en">NBA Basketball</title>
@@ -23689,101 +23557,101 @@
         <title lang="en">NBA Basketball</title>
         <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228010000 +0000" stop="20261228020000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228040000 +0000" stop="20261228050000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228090000 +0000" stop="20261228100000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101150000 +0000" stop="20270101160000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228160000 +0000" stop="20261228170000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228190000 +0000" stop="20261228200000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228210000 +0000" stop="20261228220000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
-    <programme start="20261228230000 +0000" stop="20261228235900 +0000" channel="NHL.Hockey.Dummy.us">
-        <title lang="en">NHL Hockey No subtitle</title>
-        <desc lang="en">NHL Hockey</desc>
+    <programme start="20270101230000 +0000" stop="20270101235900 +0000" channel="NBA.Basketball.Dummy.us">
+        <title lang="en">NBA Basketball</title>
+        <desc lang="en">NBA Basketball</desc>
     </programme>
     <programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="NHL.Hockey.Dummy.us">
         <title lang="en">NHL Hockey No subtitle</title>
@@ -24073,101 +23941,101 @@
         <title lang="en">NHL Hockey No subtitle</title>
         <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228010000 +0000" stop="20261228020000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228040000 +0000" stop="20261228050000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228090000 +0000" stop="20261228100000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101150000 +0000" stop="20270101160000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228160000 +0000" stop="20261228170000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228190000 +0000" stop="20261228200000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228210000 +0000" stop="20261228220000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
-    <programme start="20261228230000 +0000" stop="20261228235900 +0000" channel="PPV.EVENTS.Dummy.us">
-        <title lang="en">PPV EVENT</title>
-        <desc lang="en">PPV EVENT</desc>
+    <programme start="20270101230000 +0000" stop="20270101235900 +0000" channel="NHL.Hockey.Dummy.us">
+        <title lang="en">NHL Hockey No subtitle</title>
+        <desc lang="en">NHL Hockey</desc>
     </programme>
     <programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="PPV.EVENTS.Dummy.us">
         <title lang="en">PPV EVENT</title>
@@ -24457,101 +24325,101 @@
         <title lang="en">PPV EVENT</title>
         <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228010000 +0000" stop="20261228020000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228040000 +0000" stop="20261228050000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228090000 +0000" stop="20261228100000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101150000 +0000" stop="20270101160000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228160000 +0000" stop="20261228170000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228190000 +0000" stop="20261228200000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228210000 +0000" stop="20261228220000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
-    <programme start="20261228230000 +0000" stop="20261228235900 +0000" channel="NFL.Dummy.us">
-        <title lang="en">NFL</title>
-        <desc lang="en">NFL</desc>
+    <programme start="20270101230000 +0000" stop="20270101235900 +0000" channel="PPV.EVENTS.Dummy.us">
+        <title lang="en">PPV EVENT</title>
+        <desc lang="en">PPV EVENT</desc>
     </programme>
     <programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="NFL.Dummy.us">
         <title lang="en">NFL</title>
@@ -24841,10 +24709,106 @@
         <title lang="en">NFL</title>
         <desc lang="en">NFL</desc>
     </programme>
+    <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101150000 +0000" stop="20270101160000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
+    <programme start="20270101230000 +0000" stop="20270101235900 +0000" channel="NFL.Dummy.us">
+        <title lang="en">NFL</title>
+        <desc lang="en">NFL</desc>
+    </programme>
     <channel id="plex.tv.Stadium.plex">
     <display-name lang="en">Stadium</display-name>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/74840ea9-0c5c-4135-b298-494a67832975/stadium_vertical_-_Janet_Feng.jpg" />
-    <icon src="https://provider-static.plex.tv/epg/cms/production/74840ea9-0c5c-4135-b298-494a67832975/stadium_vertical_-_Janet_Feng.jpg" />
+    <icon src="http://www.tmsimg.com/assets/p29607758_b_s4_aa.jpg" />
+    <icon src="http://www.tmsimg.com/assets/p29607758_b_s4_aa.jpg" />
     <url>http://www.plex.tv</url>
   </channel>
   <channel id="plex.tv.Outside.plex">
@@ -24853,127 +24817,6 @@
     <icon src="https://provider-static.plex.tv/epg/cms/production/fd1cf9e2-3d98-4691-a0e4-a40f115a3352/Plex_keyart_2x3.jpg" />
     <url>http://www.plex.tv</url>
   </channel>
-  <programme start="20261229020000 +0000" stop="20261229060000 +0000" channel="plex.tv.Stadium.plex">
-    <title lang="en">BKFC 52 Barnett vs Richardson</title>
-    <desc lang="en">Reggie Barnett Jr. vs. Keith Richardson, bantamweight championship bout; Antonio Soto III vs. Kevin Croom, lightweight. From Columbia, S.C.</desc>
-    <date>2023</date>
-    <category lang="en">Sports</category>
-    <icon src="http://www.tmsimg.com/assets/p25751700_i_h8_aa.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229060000 +0000" stop="20261229100000 +0000" channel="plex.tv.Stadium.plex">
-    <title lang="en">BKFC 59: Dodson vs. Aguero</title>
-    <desc lang="en">John Dodson vs. Dagoberto Aguero, flyweight championship bout; Donald Sanchez vs. Dallas Davison, middleweight. From Tingley Coliseum in Albuquerque, N.M.</desc>
-    <date>2024</date>
-    <category lang="en">Sports</category>
-    <icon src="http://www.tmsimg.com/assets/p26781659_b_h2_aa.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="plex.tv.Stadium.plex">
-    <title lang="en">Bellator MMA</title>
-    <desc lang="en">BELLATOR champ Vadim Nemkov, Phil Davis, Corey Anderson in action.</desc>
-    <date>2021</date>
-    <category lang="en">Sports</category>
-    <icon src="http://www.tmsimg.com/assets/p19754916_b_h8_aa.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229110000 +0000" stop="20261229120000 +0000" channel="plex.tv.Stadium.plex">
-    <title lang="en">Bellator MMA</title>
-    <desc lang="en">Douglas Lima defends his welterweight title against unbeaten Yaroslav Amosov. From Mohegan Sun.</desc>
-    <date>2021</date>
-    <category lang="en">Sports</category>
-    <icon src="http://www.tmsimg.com/assets/p20068570_e_h2_aa.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229120000 +0000" stop="20261229130000 +0000" channel="plex.tv.Stadium.plex">
-    <title lang="en">Bellator MMA</title>
-    <desc lang="en">Tim Johnson and Valentin Moldavsky vie for the interim heavyweight title from Mohegan Sun Casino.</desc>
-    <date>2021</date>
-    <category lang="en">Sports</category>
-    <icon src="http://www.tmsimg.com/assets/p20068550_e_h8_aa.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="plex.tv.Stadium.plex">
-    <title lang="en">Bare Knuckle Boxing</title>
-    <desc lang="en">Replay from February 21, 2026, with 13 fights at O2 Arena in London, England.</desc>
-    <date>2026</date>
-    <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/5765274d-f97d-4881-b9e2-09dfbb72d0e9/stadium_horizontal_-_Janet_Feng.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229150000 +0000" stop="20261229190000 +0000" channel="plex.tv.Stadium.plex">
-    <title lang="en">Bare Knuckle Boxing</title>
-    <desc lang="en">Replay from January 27, 2024, at Indigo at The O2 Arena in London.</desc>
-    <date>2026</date>
-    <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/5765274d-f97d-4881-b9e2-09dfbb72d0e9/stadium_horizontal_-_Janet_Feng.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="plex.tv.Stadium.plex">
-    <title lang="en">Professional Fighters League</title>
-    <desc lang="en">From Aug. 16, 2024 at Seminole Hard Rock Hotel &amp; Casino Hollywood in Hollywood, Fla. Featuring the 2024 playoffs - light heavyweight and lightweight divisions.</desc>
-    <date>2025</date>
-    <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/5765274d-f97d-4881-b9e2-09dfbb72d0e9/stadium_horizontal_-_Janet_Feng.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-14</value>
-    </rating>
-  </programme>
-  <programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="plex.tv.Stadium.plex">
-    <title lang="en">Professional Fighters League</title>
-    <desc lang="en">Mixed martial arts league where athletes compete in a regular season, postseason and championship.</desc>
-    <date>2023</date>
-    <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/5765274d-f97d-4881-b9e2-09dfbb72d0e9/stadium_horizontal_-_Janet_Feng.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-14</value>
-    </rating>
-  </programme>
-  <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="plex.tv.Stadium.plex">
-    <title lang="en">PFL 2024 Season</title>
-    <desc lang="en">Main event: Timur Khizriev vs. Brendan Loughnane.</desc>
-    <date>2026</date>
-    <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/5765274d-f97d-4881-b9e2-09dfbb72d0e9/stadium_horizontal_-_Janet_Feng.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229220000 +0000" stop="20261230020000 +0000" channel="plex.tv.Stadium.plex">
-    <title lang="en">BKFC 61: Rivera vs. Straus</title>
-    <desc lang="en">Jimmie Rivera vs. Daniel Straus, featherweight; Mike Trizano vs. Derek Campos, lightweight; Ryan Reber vs. Anthony Foye, bantamweight. From Mohegan Sun Arena in Uncasville, Conn.</desc>
-    <date>2024</date>
-    <category lang="en">Sports</category>
-    <icon src="http://www.tmsimg.com/assets/p27000087_i_h2_ab.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
   <programme start="20261230020000 +0000" stop="20261230050000 +0000" channel="plex.tv.Stadium.plex">
     <title lang="en">BKFC 72 Dubai: Stewart vs. Strydom</title>
     <desc lang="en">Kai Stewart vs. Tommy Strydom, featherweight championship; Hannah Rankin vs. Jessica Borga, women's featherweight championship. From Dubai Tennis Stadium in Dubai, U.A.E.</desc>
@@ -25155,7 +24998,7 @@
     <desc lang="en">BKFC 63 features a women's strawweight championship bout between Britain Hart and Taylor Starling.</desc>
     <date>2024</date>
     <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/654962f8-b9c7-494a-9dfa-1e2436baf206/ftf-sports_artwork_horizontal.jpg" />
+    <icon src="https://provider-static.plex.tv/epg/cms/production/5765274d-f97d-4881-b9e2-09dfbb72d0e9/stadium_horizontal_-_Janet_Feng.jpg" />
     <episode-num system="onscreen">S1 E1</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -25293,303 +25136,101 @@
       <value>TV-PG</value>
     </rating>
   </programme>
-  <programme start="20261229000000 +0000" stop="20261229003000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Park Sessions</title>
-    <sub-title lang="en">Matt Quinn of Mt. Joy in Acadia National Park</sub-title>
-    <desc lang="en">Mt. Joy frontman Matt Quinn plays an intimate folk-rock set on the rocky coast of Acadia National Park, Maine.</desc>
+  <programme start="20270101220000 +0000" stop="20270102020000 +0000" channel="plex.tv.Stadium.plex">
+    <title lang="en">BKFC Fight Night - Newcastle: Terrill vs. McFarlane</title>
+    <desc lang="en">Mick Terrill vs. Ghost McFarlane, heavyweight title bout. From Newcastle, U.K.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
-    <episode-num system="onscreen">S2 E1</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229003000 +0000" stop="20261229010000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Park Sessions</title>
-    <sub-title lang="en">Harry Mack in Yellowstone National Park</sub-title>
-    <desc lang="en">Freestyle rap phenomenon Harry Mack improvises spontaneous sets amid the geysers of Yellowstone National Park.</desc>
-    <date>2026</date>
-    <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
-    <episode-num system="onscreen">S2 E2</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229010000 +0000" stop="20261229023000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Race Across the World</title>
-    <sub-title lang="en">Race Across the World: Dawson City to Banff</sub-title>
-    <desc lang="en">After a journey across two continents, the final four teams race 1,500 miles to the finish line.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
-    <episode-num system="onscreen">S3 E3</episode-num>
-  </programme>
-  <programme start="20261229023000 +0000" stop="20261229030000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Red Bull: Keep Your Tips Up</title>
-    <sub-title lang="en">Keep Your Tips Up: Movie Magic and Filming the Lost Rider</sub-title>
-    <desc lang="en">After many painstaking hours of riding, and editing, Sean presents The Lost Rider.</desc>
-    <date>2024</date>
-    <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/KYTU204_Episode_16x9.jpg" />
-    <episode-num system="onscreen">S2 E4</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229030000 +0000" stop="20261229033000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Park Sessions</title>
-    <sub-title lang="en">Matt Quinn of Mt. Joy in Acadia National Park</sub-title>
-    <desc lang="en">Mt. Joy frontman Matt Quinn plays an intimate folk-rock set on the rocky coast of Acadia National Park, Maine.</desc>
-    <date>2026</date>
-    <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
-    <episode-num system="onscreen">S2 E1</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229033000 +0000" stop="20261229040000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Park Sessions</title>
-    <sub-title lang="en">Harry Mack in Yellowstone National Park</sub-title>
-    <desc lang="en">Freestyle rap phenomenon Harry Mack improvises spontaneous sets amid the geysers of Yellowstone National Park.</desc>
-    <date>2026</date>
-    <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
-    <episode-num system="onscreen">S2 E2</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229040000 +0000" stop="20261229053000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Race Across the World</title>
-    <sub-title lang="en">Race Across the World: Dawson City to Banff</sub-title>
-    <desc lang="en">After a journey across two continents, the final four teams race 1,500 miles to the finish line.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
-    <episode-num system="onscreen">S3 E3</episode-num>
-  </programme>
-  <programme start="20261229053000 +0000" stop="20261229080000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">USSS 2026-27</title>
-    <sub-title lang="en">US Ski and Snowboard: Stifel Birds of Prey, Audi FIS Ski World Cup: Men's Super-G</sub-title>
-    <desc lang="en">Beaver Creek Stifel Birds of Prey Audi FIS Ski World Cup: men's and women's racing, Dec 3-13, with live music.</desc>
-    <date>2026</date>
-    <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
-    <episode-num system="onscreen">S2 E10</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229080000 +0000" stop="20261229100000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Warren Miller’s Skiing On My Mind</title>
-    <desc lang="en">Join Warren Miller and fellow skiers as they travel and ski some of the most famous resorts on the planet.</desc>
-    <date>2023</date>
-    <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/SOMM101_Episode_16x9.jpg" />
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229100000 +0000" stop="20261229103000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Ascend TV</title>
-    <sub-title lang="en">Colorado Core: Winter Park, Colorado</sub-title>
-    <desc lang="en">Winter Park, Colorado ski family: a day in the life of the Irvings, whose two kids compete on the world stage.</desc>
-    <date>2027</date>
-    <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
-    <episode-num system="onscreen">S9 E5</episode-num>
-    <premiere lang="en" />
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229103000 +0000" stop="20261229110000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Park Sessions</title>
-    <sub-title lang="en">Mike Posner in Zion National Park</sub-title>
-    <desc lang="en">Musician and adventurer Mike Posner performs an intimate set at the beatiful Zion National Park.</desc>
-    <date>2023</date>
-    <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
+    <icon src="http://www.tmsimg.com/assets/p32291788_b_h2_aa.jpg" />
     <episode-num system="onscreen">S1 E1</episode-num>
     <rating system="US">
       <value>TV-PG</value>
     </rating>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229113000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Road Trip Angler</title>
-    <sub-title lang="en">Backyard Rivers, North Carolina Mountains</sub-title>
-    <desc lang="en">Fly fishing for beautiful mountain trout in the cold, clear streams of the North Carolina Mountains.</desc>
+  <programme start="20270102020000 +0000" stop="20270102060000 +0000" channel="plex.tv.Stadium.plex">
+    <title lang="en">BKFC 87 Hollywood: Stewart vs. Gaffie</title>
+    <desc lang="en">Featuring Kai Stewart vs. Nico Gaffie, Rosalinda Rodriguez vs. Shelby Cannon, plus more in bare-knuckle boxing action from Hollywood, Fla.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
-    <episode-num system="onscreen">S3 E3</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229113000 +0000" stop="20261229120000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Road Trip Angler</title>
-    <sub-title lang="en">Salt Air and Old Friends, Wrightsville Beach, North Carolina</sub-title>
-    <desc lang="en">Hitting the sands of Wrightsville Beach for some exciting surf casting and nearshore fishing action.</desc>
-    <date>2026</date>
-    <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
-    <episode-num system="onscreen">S3 E4</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229120000 +0000" stop="20261229123000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Warren Miller Vault</title>
-    <sub-title lang="en">Warren Miller's Skiing Symphony</sub-title>
-    <desc lang="en">It’s time to get your winter stoke on - it's the Warren Miller Half-Hour!</desc>
-    <date>2021</date>
-    <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/WM101_Episode_16x9.jpg" />
+    <icon src="http://www.tmsimg.com/assets/p32491571_b_h2_ab.jpg" />
     <episode-num system="onscreen">S1 E1</episode-num>
     <rating system="US">
       <value>TV-PG</value>
     </rating>
   </programme>
-  <programme start="20261229123000 +0000" stop="20261229130000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Warren Miller Vault</title>
-    <sub-title lang="en">Snowy Adventures by Warren Miller</sub-title>
-    <desc lang="en">It’s time to get your winter stoke on - it's the Warren Miller Half-Hour!</desc>
-    <date>2021</date>
-    <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/WM101_Episode_16x9.jpg" />
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229130000 +0000" stop="20261229133000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">The Road Less Eaten with Biju Thomas</title>
-    <sub-title lang="en">Heber Valley, UT: Small-Town Culinary Mecca</sub-title>
-    <desc lang="en">Chef Biju Thomas explores Utah's Heber Valley, discovering charming restaurants and world-class cheeses.</desc>
-    <date>2024</date>
-    <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/TRLE204_Episode_16x9.jpg" />
-    <episode-num system="onscreen">S2 E4</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229133000 +0000" stop="20261229140000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">The Road Less Eaten with Biju Thomas</title>
-    <sub-title lang="en">Vail, CO: Alpine Cycling and Summer Food</sub-title>
-    <desc lang="en">Chef Biju Thomas explores summer in Vail through high-altitude cycling and iconic mountain-side dining.</desc>
-    <date>2023</date>
-    <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/TRLE204_Episode_16x9.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">The Road Less Eaten with Biju Thomas</title>
-    <sub-title lang="en">Nashville, TN: Hot Chicken and Gravel Biking</sub-title>
-    <desc lang="en">The Nashville gravel biking scene and the city's legendary hot chicken culture with Saint Motel's Greg Erwin.</desc>
-    <date>2023</date>
-    <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/TRLE204_Episode_16x9.jpg" />
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229143000 +0000" stop="20261229160000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Race Across the World</title>
-    <sub-title lang="en">Tatacoa Desert to Puno</sub-title>
-    <desc lang="en">Setting off from the Tatacoa Desert, teams face a challenging detour around Ecuador before heading into Peru.</desc>
-    <date>2026</date>
-    <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW202_Episode_16x9.jpg" />
-    <episode-num system="onscreen">S2 E4</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229160000 +0000" stop="20261229170000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Work on the Wild Side</title>
-    <sub-title lang="en">Helping the Strong</sub-title>
-    <desc lang="en">A team races deep into the bush to find and treat Matambu, a seriously injured, partially blind bull elephant.</desc>
-    <date>2026</date>
-    <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UWOTW113_Episode_16x9.jpg" />
-    <episode-num system="onscreen">S1 E16</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Work on the Wild Side</title>
-    <sub-title lang="en">Living Wild</sub-title>
-    <desc lang="en">Jenna and Sean push their elephant research deeper into the wild to help shape future conservation policy.</desc>
-    <date>2026</date>
-    <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UWOTW113_Episode_16x9.jpg" />
-    <episode-num system="onscreen">S1 E17</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Huckberry Homes</title>
-    <sub-title lang="en">Historic Cabin Sanctuary and Songwriting Oasis, Cash Cabin and Scott Ballew</sub-title>
-    <desc lang="en">Tour Johnny Cash’s Cash Cabin studio in Tennessee and filmmaker Scott Ballew’s creative home in Austin, Texas.</desc>
-    <date>2026</date>
-    <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UHBH201_Episode_16x9.jpg" />
-    <episode-num system="onscreen">S2 E3</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Huckberry Homes</title>
-    <sub-title lang="en">Lived-In Luxury and Fine Wine, André Hueston Mack</sub-title>
-    <desc lang="en">Tour the warm, lived-in Brooklyn home of award-winning sommelier and winemaker André Hueston Mack.</desc>
-    <date>2026</date>
-    <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UHBH201_Episode_16x9.jpg" />
-    <episode-num system="onscreen">S2 E4</episode-num>
-    <rating system="US">
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">Ski A&amp;E</title>
-    <sub-title lang="en">The High Price of Pain</sub-title>
-    <desc lang="en">In an exciting, high-octane past-time, accidents will happen, so make sure you take out insurance.</desc>
+  <programme start="20270102060000 +0000" stop="20270102070000 +0000" channel="plex.tv.Stadium.plex">
+    <title lang="en">BKFC 57</title>
+    <desc lang="en">Ryan Reber vs. Derek Perez, bantamweight; Stephen Townsel vs. Leo Bercier, cruiserweight; Matt Russo vs. Justin Street, flyweight. From Hollywood, Fla.</desc>
     <date>2025</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/USAE105_Episode_16x9.jpg" />
-    <episode-num system="onscreen">S1 E6</episode-num>
+    <icon src="http://www.tmsimg.com/assets/p29572182_i_h2_aa.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
     <rating system="US">
       <value>TV-PG</value>
     </rating>
   </programme>
-  <programme start="20261229200000 +0000" stop="20261229220000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">USSS 2026-27</title>
-    <sub-title lang="en">US Ski and Snowboard: Toyota U.S. Grand Prix - Copper Mountain: Snowboard Halfpipe</sub-title>
-    <desc lang="en">USSS.</desc>
-    <date>2027</date>
-    <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
-    <episode-num system="onscreen">S2 E18</episode-num>
-  </programme>
-  <programme start="20261229220000 +0000" stop="20261230000000 +0000" channel="plex.tv.Outside.plex">
-    <title lang="en">USSS 2026-27</title>
-    <sub-title lang="en">US Ski and Snowboard: Toyota U.S. Grand Prix - Copper Mountain: Freeski Halfpipe</sub-title>
-    <desc lang="en">Toyota U.S. Grand Prix: elite freeski and snowboard slopestyle returns to Breckenridge to start its 30th year.</desc>
+  <programme start="20270102070000 +0000" stop="20270102100000 +0000" channel="plex.tv.Stadium.plex">
+    <title lang="en">SFT Combat</title>
+    <desc lang="en">From BandSports Studios in Sao Paulo, Brazil.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
-    <episode-num system="onscreen">S2 E19</episode-num>
-    <premiere lang="en" />
+    <icon src="https://provider-static.plex.tv/epg/cms/production/5765274d-f97d-4881-b9e2-09dfbb72d0e9/stadium_horizontal_-_Janet_Feng.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="plex.tv.Stadium.plex">
+    <title lang="en">Bare Knuckle Boxing</title>
+    <desc lang="en">Replay from April 18, 2025, at Vale Arena in Cardiff, Wales.</desc>
+    <date>2026</date>
+    <category lang="en">Sports</category>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/5765274d-f97d-4881-b9e2-09dfbb72d0e9/stadium_horizontal_-_Janet_Feng.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102120000 +0000" stop="20270102150000 +0000" channel="plex.tv.Stadium.plex">
+    <title lang="en">Bare Knuckle Boxing</title>
+    <desc lang="en">Replay from 4.4.25 Myrtle Beach Sports Center.</desc>
+    <date>2026</date>
+    <category lang="en">Sports</category>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/5765274d-f97d-4881-b9e2-09dfbb72d0e9/stadium_horizontal_-_Janet_Feng.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102190000 +0000" channel="plex.tv.Stadium.plex">
+    <title lang="en">Bare Knuckle Boxing</title>
+    <desc lang="en">Replay from March 22, 2025, at The Hangar in Wolverhampton, UK.</desc>
+    <date>2026</date>
+    <category lang="en">Sports</category>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/5765274d-f97d-4881-b9e2-09dfbb72d0e9/stadium_horizontal_-_Janet_Feng.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="plex.tv.Stadium.plex">
+    <title lang="en">Extreme Fighting Championship</title>
+    <desc lang="en">From July 11, 2024, at EFC Performance Institute in Sandton, South Africa.</desc>
+    <date>2026</date>
+    <category lang="en">Sports</category>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/5765274d-f97d-4881-b9e2-09dfbb72d0e9/stadium_horizontal_-_Janet_Feng.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="plex.tv.Stadium.plex">
+    <title lang="en">Extreme Fighting Championship 132</title>
+    <desc lang="en">From Sandton, South Africa.</desc>
+    <date>2026</date>
+    <category lang="en">Sports</category>
+    <icon src="http://www.tmsimg.com/assets/p32729110_i_h8_aa.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
     <rating system="US">
       <value>TV-PG</value>
     </rating>
@@ -25600,7 +25241,7 @@
     <desc lang="en">Tour Johnny Cash’s Cash Cabin studio in Tennessee and filmmaker Scott Ballew’s creative home in Austin, Texas.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UHBH201_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UHBH203_Episode_16x9.jpg" />
     <episode-num system="onscreen">S2 E3</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -25612,7 +25253,7 @@
     <desc lang="en">Tour the warm, lived-in Brooklyn home of award-winning sommelier and winemaker André Hueston Mack.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UHBH201_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UHBH203_Episode_16x9.jpg" />
     <episode-num system="onscreen">S2 E4</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -25624,7 +25265,7 @@
     <desc lang="en">Race across Canada: pairs go from Calgary and Edmonton to Churchill, Manitoba, on a strict three-day deadline.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW202_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW204_Episode_16x9.jpg" />
     <episode-num system="onscreen">S3 E4</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -25644,7 +25285,7 @@
     <desc lang="en">We travel to New York to get a rare look inside The Explorers Club headquarters.</desc>
     <date>2025</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UHBH201_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UHBH203_Episode_16x9.jpg" />
     <episode-num system="onscreen">S1 E3</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -25656,7 +25297,7 @@
     <desc lang="en">This episode of Huckberry Homes, we drove out to the Texas Hill Country to see our good friend Cameron Duddy.</desc>
     <date>2025</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UHBH201_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UHBH203_Episode_16x9.jpg" />
     <episode-num system="onscreen">S1 E4</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -25668,7 +25309,7 @@
     <desc lang="en">Race across Canada: pairs go from Calgary and Edmonton to Churchill, Manitoba, on a strict three-day deadline.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW202_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW204_Episode_16x9.jpg" />
     <episode-num system="onscreen">S3 E4</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -25745,7 +25386,7 @@
     <desc lang="en">Sean Pettit and the crew make their way to Niseko for some five-star snow.</desc>
     <date>2024</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/KYTU204_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/KYTU102_Episode_16x9.jpg" />
     <episode-num system="onscreen">S1 E2</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -25757,7 +25398,7 @@
     <desc lang="en">Colorado gives Sean Petit and crew a win, as Crested Butte provides them with a shot-filled ski trip.</desc>
     <date>2024</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/KYTU204_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/KYTU102_Episode_16x9.jpg" />
     <episode-num system="onscreen">S1 E3</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -25769,7 +25410,7 @@
     <desc lang="en">Explore Mexico’s volcanic heart: from agave harvests to secret surf coves.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/DRT106_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/DRT303_Episode_16x9.jpg" />
     <episode-num system="onscreen">S3 E3</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -25781,7 +25422,7 @@
     <desc lang="en">The DIRT crew travels to Kyushu, Japan to explore its local food and culture.</desc>
     <date>2024</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/DRT106_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/DRT303_Episode_16x9.jpg" />
     <episode-num system="onscreen">S2 E2</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -25805,7 +25446,7 @@
     <desc lang="en">Harriet fights on the frontline of human-elephant conflict, a crisis threatening communities and wildlife.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UWOTW113_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UWOTW116_Episode_16x9.jpg" />
     <episode-num system="onscreen">S1 E18</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -25817,7 +25458,7 @@
     <desc lang="en">A joint rescue and rehab mission unites the team, putting every skill and bond to the test.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UWOTW113_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UWOTW116_Episode_16x9.jpg" />
     <episode-num system="onscreen">S1 E19</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -25829,7 +25470,7 @@
     <desc lang="en">Tour author and WM Brown editor Matt Hranek’s Upstate New York retreat, for cooking, hosting, and living well.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UHBH201_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UHBH203_Episode_16x9.jpg" />
     <episode-num system="onscreen">S2 E7</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -25850,7 +25491,7 @@
     <desc lang="en">Changeover Day in Val Thorens, which means a lot of first time and out-of-practice skiers hitting the slopes.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/USAE105_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/USAE106_Episode_16x9.jpg" />
     <episode-num system="onscreen">S1 E7</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -26032,7 +25673,7 @@
     <desc lang="en">These are the undisputed, best ski movies from the Warren Miller film vault.</desc>
     <date>2020</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/SSP407_Episode_16x9.jpeg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/SSP305_Episode_16x9.jpg" />
     <episode-num system="onscreen">S3 E5</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -26044,7 +25685,7 @@
     <desc lang="en">These are the undisputed, best ski movies from the Warren Miller film vault.</desc>
     <date>2020</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/SSP407_Episode_16x9.jpeg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/SSP305_Episode_16x9.jpg" />
     <episode-num system="onscreen">S3 E6</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -26056,7 +25697,7 @@
     <desc lang="en">These are the undisputed, best ski movies from the Warren Miller film vault.</desc>
     <date>2020</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/SSP407_Episode_16x9.jpeg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/SSP305_Episode_16x9.jpg" />
     <episode-num system="onscreen">S2 E6</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -26068,7 +25709,7 @@
     <desc lang="en">Five pairs set off from Mexico City to begin an adventure to the southernmost city in the world, Ushuaia.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW202_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW204_Episode_16x9.jpg" />
     <episode-num system="onscreen">S2 E1</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -26080,7 +25721,7 @@
     <desc lang="en">The race continues from Copán Ruinas in Western Honduras toward the second checkpoint in Panama City.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW202_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW204_Episode_16x9.jpg" />
     <episode-num system="onscreen">S2 E2</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -26092,7 +25733,7 @@
     <desc lang="en">Departing Panama City, the four remaining teams must navigate the Caribbean Sea to bypass the Darien Gap.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW202_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW204_Episode_16x9.jpg" />
     <episode-num system="onscreen">S2 E3</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -26104,7 +25745,7 @@
     <desc lang="en">Setting off from the Tatacoa Desert, teams face a challenging detour around Ecuador before heading into Peru.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW202_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW204_Episode_16x9.jpg" />
     <episode-num system="onscreen">S2 E4</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -26116,7 +25757,7 @@
     <desc lang="en">At the halfway mark of the 25,000 km journey, the teams head toward Cafayate in northern Argentina.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW202_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW204_Episode_16x9.jpg" />
     <episode-num system="onscreen">S2 E5</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -26128,7 +25769,7 @@
     <desc lang="en">The sixth leg spans 3,600 km east from Cafayate, Argentina, to the island of Ilha Grande, Brazil.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW202_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW204_Episode_16x9.jpg" />
     <episode-num system="onscreen">S2 E6</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -26140,7 +25781,7 @@
     <desc lang="en">With depleted budgets and nearly 8,000 km remaining to Ushuaia, financial management becomes vital.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW202_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW204_Episode_16x9.jpg" />
     <episode-num system="onscreen">S2 E7</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -26152,7 +25793,7 @@
     <desc lang="en">The final 4,800 km leg brings the teams through Patagonia toward the finish line in Ushuaia, Argentina.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW202_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW204_Episode_16x9.jpg" />
     <episode-num system="onscreen">S2 E8</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -26170,7 +25811,7 @@
     <desc lang="en">The final 4,800 km leg brings the teams through Patagonia toward the finish line in Ushuaia, Argentina.</desc>
     <date>2026</date>
     <category lang="en">Sports</category>
-    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW202_Episode_16x9.jpg" />
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/URATW204_Episode_16x9.jpg" />
     <episode-num system="onscreen">S2 E8</episode-num>
     <rating system="US">
       <value>TV-PG</value>
@@ -26253,6 +25894,16 @@
       <value>TV-PG</value>
     </rating>
   </programme>
+  <programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">Warren Miller’s There Comes a Time</title>
+    <desc lang="en">There Comes a Time in every skier's life where they must decide whether to hit the slopes or go lay in bed.</desc>
+    <date>2023</date>
+    <category lang="en">Sports</category>
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/TCT101_Episode_16x9.jpg" />
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
   <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="plex.tv.Outside.plex">
     <title lang="en">Warren Miller’s Chasing Shadows</title>
     <desc lang="en">Watch JT Holmes, Seth Wescott, Caroline Gleich, and more as they pursue turns on the mountains of our dreams.</desc>
@@ -26269,6 +25920,192 @@
     <date>2025</date>
     <category lang="en">Sports</category>
     <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/WMSF101_Episode_16x9.jpg" />
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">Warren Miller's SNO-CIETY</title>
+    <desc lang="en">Warren Miller’s SNO-CIETY: ski film with Daron Rahlves and Breezy Johnson, big mountain lines and urban hills.</desc>
+    <date>2026</date>
+    <category lang="en">Sports</category>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">Warren Miller’s Double Exposure</title>
+    <desc lang="en">Two legendary brother duos, the Egans and the DesLauriers, conquer towering peaks and treacherous descents.</desc>
+    <date>2025</date>
+    <category lang="en">Sports</category>
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/DBEP101_Episode_16x9.jpg" />
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">Warren Miller’s There Comes a Time</title>
+    <desc lang="en">There Comes a Time in every skier's life where they must decide whether to hit the slopes or go lay in bed.</desc>
+    <date>2023</date>
+    <category lang="en">Sports</category>
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/TCT101_Episode_16x9.jpg" />
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">Warren Miller’s Ski in the Sun</title>
+    <desc lang="en">Cloudy days that produce snow are great, but there’s nothing like when you get to Ski in the Sun.</desc>
+    <date>2023</date>
+    <category lang="en">Sports</category>
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/SITS101_Episode_16x9.jpg" />
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">Warren Miller’s Ski Time</title>
+    <desc lang="en">Time is the most precious and valuable thing we own, so hopefully, you’ll invest yours in Ski Time.</desc>
+    <date>2023</date>
+    <category lang="en">Sports</category>
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/SKTI101_Episode_16x9.jpg" />
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102103000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">Ascend TV</title>
+    <sub-title lang="en">Colorado Core: Winter Park, Colorado</sub-title>
+    <desc lang="en">Winter Park, Colorado ski family: a day in the life of the Irvings, whose two kids compete on the world stage.</desc>
+    <date>2027</date>
+    <category lang="en">Sports</category>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
+    <episode-num system="onscreen">S9 E5</episode-num>
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102103000 +0000" stop="20270102110000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">Park Sessions</title>
+    <sub-title lang="en">Tash Sultana in Shenandoah National Park</sub-title>
+    <desc lang="en">Looping virtuoso Tash Sultana plays a psychedelic live set in Shenandoah National Park’s Blue Ridge Mountains.</desc>
+    <date>2026</date>
+    <category lang="en">Sports</category>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
+    <episode-num system="onscreen">S2 E3</episode-num>
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">Road Trip Angler</title>
+    <sub-title lang="en">Old Florida Fishing, Forgotten Coast</sub-title>
+    <desc lang="en">Stepping back in time to fish the unspoiled waters of Florida's Forgotten Coast.</desc>
+    <date>2026</date>
+    <category lang="en">Sports</category>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
+    <episode-num system="onscreen">S5 E3</episode-num>
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">Road Trip Angler</title>
+    <sub-title lang="en">Saltwater Marshes, Louisiana</sub-title>
+    <desc lang="en">Navigating the expansive saltwater marshes of Louisiana for world-class redfish action.</desc>
+    <date>2026</date>
+    <category lang="en">Sports</category>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
+    <episode-num system="onscreen">S5 E4</episode-num>
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102120000 +0000" stop="20270102130000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">Escape (ESC)</title>
+    <sub-title lang="en">Escape (ESC) 2</sub-title>
+    <desc lang="en">UESP.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102160000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">Natural Selection Tour: Surf South Africa 2026</title>
+    <desc lang="en">Natural Selection Surf year two: top freesurfers live off the grid for 10 days on South Africa's remote coast.</desc>
+    <date>2027</date>
+    <category lang="en">Sports</category>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">Escape (ESC)</title>
+    <desc lang="en">Escape follows riders heading into the backcountry and riding big lines purely for the love of snowboarding.</desc>
+    <date>2025</date>
+    <category lang="en">Sports</category>
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/UESP101_Episode_16x9.jpg" />
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102163000 +0000" stop="20270102180000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">USSS 2026-27</title>
+    <sub-title lang="en">US Ski and Snowboard: Toyota U.S. Grand Prix - Breckenridge: Freeski Slopestyle Finals</sub-title>
+    <desc lang="en">USSS.</desc>
+    <date>2027</date>
+    <category lang="en">Sports</category>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
+    <episode-num system="onscreen">S2 E15</episode-num>
+  </programme>
+  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">USSS 2026-27</title>
+    <sub-title lang="en">US Ski and Snowboard: Toyota U.S. Grand Prix - Copper Mountain: Snowboard Halfpipe</sub-title>
+    <desc lang="en">USSS.</desc>
+    <date>2027</date>
+    <category lang="en">Sports</category>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
+    <episode-num system="onscreen">S2 E18</episode-num>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">USSS 2026-27</title>
+    <sub-title lang="en">US Ski and Snowboard: Toyota U.S. Grand Prix - Breckenridge: Snowboard Slopestyle Finals</sub-title>
+    <desc lang="en">USSS.</desc>
+    <date>2027</date>
+    <category lang="en">Sports</category>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
+    <episode-num system="onscreen">S2 E17</episode-num>
+  </programme>
+  <programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">Natural Selection Tour: Cam Zink Origins</title>
+    <desc lang="en">UNSCZO.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://provider-static.plex.tv/epg/cms/production/70c9527c-a763-4f8a-996c-80e38376185f/Plex_keyart_16x9.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+  <programme start="20270102230000 +0000" stop="20270102233000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">SOS: Extreme Rescue</title>
+    <sub-title lang="en">Trapped Underground</sub-title>
+    <desc lang="en">Two teenagers are cut off by an underground lake inside an abandoned mine with floodwater rising around them.</desc>
+    <date>2026</date>
+    <category lang="en">Sports</category>
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/USOS302_Episode_16x9.jpg" />
+    <episode-num system="onscreen">S3 E2</episode-num>
+    <rating system="US">
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="plex.tv.Outside.plex">
+    <title lang="en">SOS: Extreme Rescue</title>
+    <sub-title lang="en">Hanging On</sub-title>
+    <desc lang="en">Trapped on a narrow ledge with sheer drops, an injured climber can't be moved without risking a fall.</desc>
+    <date>2026</date>
+    <category lang="en">Sports</category>
+    <icon src="https://d18cnrfbbie93.cloudfront.net/OTV/episode/USOS302_Episode_16x9.jpg" />
+    <episode-num system="onscreen">S3 E3</episode-num>
     <rating system="US">
       <value>TV-PG</value>
     </rating>
